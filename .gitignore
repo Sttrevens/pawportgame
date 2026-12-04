@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+porchlight/bridge/config.json
+porchlight/bridge/config-care.json
+porchlight/ios/build/
+porchlight/ios/DerivedData/
+video/.build/
+*.raw.mp4

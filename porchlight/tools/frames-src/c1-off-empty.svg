@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320"><defs>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient>
+<radialGradient id="pool" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#FFE3A8" stop-opacity=".42"/><stop offset="1" stop-color="#FFE3A8" stop-opacity="0"/></radialGradient>
+</defs><g transform="scale(1 1.3333)"><rect width="320" height="240" fill="#D2AC81"/><path d="M0 34H320" stroke="#B48D63" stroke-width="2"/><path d="M0 74H320" stroke="#B48D63" stroke-width="2"/><path d="M0 122H320" stroke="#B48D63" stroke-width="2"/><path d="M0 178H320" stroke="#B48D63" stroke-width="2"/><path d="M96 0v34M214 0v34M40 34v40M262 34v40M150 74v48M20 122v56M300 122v56" stroke="#B48D63" stroke-width="1.5" opacity=".7"/>
+    
+    <ellipse cx="160" cy="236" rx="104" ry="16" fill="#000" opacity=".16"/>
+    <ellipse cx="160" cy="220" rx="94" ry="26" fill="#6E93A5"/><ellipse cx="160" cy="218" rx="80" ry="19" fill="#3F5E6E"/>
+    <path d="M66 220a94 26 0 0 0 188 0v8a94 22 0 0 1-188 0z" fill="#5B7F92"/>
+    <rect width="320" height="240" fill="#0B0E18" opacity="0.8"/><rect width="320" height="240" fill="url(#vig)"/>
+<text x="8" y="14" font-family="Helvetica" font-size="9" fill="#fff" opacity=".6">simulated</text></g></svg>

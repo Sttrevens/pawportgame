@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#2A2430">
+  <title>Pawport</title>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="stage" class="stage t-day at-bowl">
+    <svg id="scene" class="scene" viewBox="0 0 844 390" preserveAspectRatio="xMidYMid slice"></svg>
+
+    <div id="interface-frame" class="interface-frame">
+    <div id="interface" class="interface">
+    <div class="hud">
+      <div class="hearts" id="hearts-box">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path id="heart-icon"/></svg>
+        <span id="hearts">0</span>
+      </div>
+      <p id="air" class="air"></p>
+    </div>
+
+    <button id="today" class="today" type="button"><b>Today</b><span id="today-status">Loading care plan…</span><i><em id="today-progress"></em></i></button>
+    <div id="visit-banner" class="visit-banner" hidden>
+      <b id="visit-title"></b>
+      <span id="visit-note"></span>
+      <button id="visit-back" class="keep" type="button"></button>
+    </div>
+
+    <p id="line" class="line" aria-live="polite"></p>
+
+    <section id="finder" class="finder">
+      <div class="finder-side">
+        <div class="seg" role="group">
+          <button id="tab-bowl" type="button" aria-pressed="true"></button>
+          <button id="tab-nest" type="button" aria-pressed="false"></button>
+        </div>
+        <button id="light" class="light" type="button" aria-pressed="false"><span id="light-word"></span><i></i></button>
+        <button id="shutter" class="shutter" type="button"><i></i></button>
+        <button id="camera-videos" class="camera-videos" type="button" hidden></button>
+      </div>
+      <div id="finder-window" class="finder-window">
+        <img id="cam-img" alt="" width="320" height="240">
+        <svg id="finder-cat" viewBox="0 0 320 240" aria-hidden="true"></svg>
+        <svg class="marks" viewBox="0 0 188 141" aria-hidden="true"><path d="M8 20V8h12M168 8h12v12"/></svg>
+        <span id="finder-new" class="finder-new" hidden></span>
+        <span id="cam-note" class="cam-note" hidden></span>
+        <p class="finder-text"><b id="finder-who"></b><span class="finder-line"><span id="finder-pips" class="pips" aria-hidden="true"></span><span id="finder-what"></span></span></p>
+        <i id="flash" class="flash"></i>
+      </div>
+    </section>
+
+    <div class="dock">
+      <div id="foods" class="foods"></div>
+      <div class="rations" id="rations">
+        <span id="ration-pips" class="pips"></span>
+        <span id="ration-text"></span>
+      </div>
+      <button id="stop" class="plain on-deck" type="button" hidden></button>
+      <nav class="nav">
+        <button id="nav-meowdex" class="plain on-deck" type="button"><span id="nav-meowdex-name"></span><small id="meowdex-word"></small></button>
+        <button id="nav-porch" class="plain on-deck" type="button"><span id="nav-porch-name"></span><small id="porch-word"></small></button>
+        <button id="nav-social" class="plain on-deck" type="button"><span id="nav-social-name"></span><small id="social-word"></small></button>
+        <button id="nav-link" class="plain on-deck" type="button"><span id="nav-link-name"></span><small id="link-word"></small></button>
+      </nav>
+    </div>
+
+    <div id="scrim" class="scrim" hidden></div>
+    <aside id="sheet" class="sheet" hidden>
+      <header>
+        <h2 id="sheet-title"></h2>
+        <button id="sheet-close" class="plain" type="button"></button>
+      </header>
+      <div id="sheet-body" class="sheet-body"></div>
+    </aside>
+
+    <p class="rotate" id="rotate"></p>
+    </div>
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
